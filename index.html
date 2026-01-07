@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CleanBin - Akıllı Atık Rehberi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>CleanBin</h1>
+    <p class="subtitle">Akıllı Atık Yönetimi ve Geri Dönüşüm Bilinci</p>
+
+    <div class="search">
+      <input id="searchInput" type="text" placeholder="Atık ara: şişe, pil, kavanoz, karton..." />
+      <button id="searchBtn">Ara</button>
+    </div>
+
+    <div id="searchResult" class="notice hidden"></div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Atık Sınıflandırma Rehberi</h2>
+      <div id="categoryGrid" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>1 Dakikada Geri Dönüşüm</h2>
+      <div id="tipsGrid" class="grid tips"></div>
+    </section>
+
+    <section class="quizCard">
+      <div class="quizHeader">
+        <h2>Quiz / Anket</h2>
+        <button id="startQuizBtn" class="primary">Quiz Başlat</button>
+      </div>
+      <div id="quizArea" class="hidden"></div>
+      <div id="quizResult" class="hidden"></div>
+      <div id="historyArea" class="history"></div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="backdrop hidden"></div>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modalHeader">
+      <h3 id="modalTitle"></h3>
+      <button id="modalCloseBtn" class="ghost">Kapat</button>
+    </div>
+    <div id="modalBody" class="modalBody"></div>
+  </div>
+
+  <footer class="container footer">
+    <small>© CleanBin | HTML/CSS/JS + LocalStorage</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
